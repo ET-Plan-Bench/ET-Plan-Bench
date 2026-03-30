@@ -4,6 +4,10 @@
 
 Arxiv: https://arxiv.org/abs/2410.14682
 
+🎉 Paper is accepted by IROS 2025 and ICLR 2025 Workshop
+
+🎉 ET-Plan-Bench Benchmark is integrated into the Embodied Arena https://www.embodied-arena.com/#/ as one of the Embodied Task Planning Leaderboard
+
 ## Data Statistics
 ![](images/data_stats.png)
 
